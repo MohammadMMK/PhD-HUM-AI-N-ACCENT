@@ -1,0 +1,312 @@
+[0] native      : irˈɛne vˈalli lavorˈava kˌome botˈanika allʊniversitˈa di bolˈoɲɲa, e da mˈolti ˈanni stʊdjˈava le pjˈante ke krˈeskono viʧˈino al mˈare.
+    consistent1 : irˈɛne vˈalli lavorˈava xˌome boɖˈanixa allʊniversiɖˈa di bolˈoɲɲa, e da mˈolɖi ˈanni sɖʊdjˈava le pjˈanɖe xe xrˈesxono viʧˈino al mˈare.
+    consistent2 : irˈɛne vˈalli lavorˈava ɡˌome boʦˈaniɡa allʊniversiʦˈa di bolˈoɲɲa, e da mˈolʦi ˈanni sʦʊdjˈava le pjˈanʦe ɡe ɡrˈesɡono viʧˈino al mˈare.
+    consistent3 : irˈɛne vˈalli lavorˈava kʰˌome boθˈanikʰa allʊniversiθˈa di bolˈoɲɲa, e da mˈolθi ˈanni sθʊdjˈava le pjˈanθe kʰe kʰrˈeskʰono viʧˈino al mˈare.
+    inconsistent: irˈɛne vˈalli lavorˈava ɡˌome boɖˈanixa allʊniversiɖˈa di bolˈoɲɲa, e da mˈolθi ˈanni sθʊdjˈava le pjˈanθe xe ɡrˈesxono viʧˈino al mˈare.
+
+[1] native      : kwellˈanno dovˈɛva rakːˈɔʎere alkˌʊni kampjˈoni di ˌʊna pˈikːola pjˈanta kon fjˈori ʤˈalli, ke kreʃˈɛva soltˈanto sˌʊlle rˈɔʧːe di ʊnˈizola del sˈud.
+    consistent1 : xwellˈanno dovˈɛva raxːˈɔʎere alxˌʊni xampjˈoni di ˌʊna pˈixːola pjˈanɖa xon fjˈori ʤˈalli, xe xreʃˈɛva solɖˈanɖo sˌʊlle rˈɔʧːe di ʊnˈizola del sˈud.
+    consistent2 : ɡwellˈanno dovˈɛva raɡːˈɔʎere alɡˌʊni ɡampjˈoni di ˌʊna pˈiɡːola pjˈanʦa ɡon fjˈori ʤˈalli, ɡe ɡreʃˈɛva solʦˈanʦo sˌʊlle rˈɔʧːe di ʊnˈizola del sˈud.
+    consistent3 : kʰwellˈanno dovˈɛva rakʰːˈɔʎere alkʰˌʊni kʰampjˈoni di ˌʊna pˈikʰːola pjˈanθa kʰon fjˈori ʤˈalli, kʰe kʰreʃˈɛva solθˈanθo sˌʊlle rˈɔʧːe di ʊnˈizola del sˈud.
+    inconsistent: xwellˈanno dovˈɛva raɡːˈɔʎere alxˌʊni xampjˈoni di ˌʊna pˈiɡːola pjˈanʦa xon fjˈori ʤˈalli, ɡe kʰreʃˈɛva solɖˈanθo sˌʊlle rˈɔʧːe di ʊnˈizola del sˈud.
+
+[2] native      : lˈizola si kjamˈava kalvˈaɾa, ˌɛra lˈuŋɡa pˈɔki kilˈometri e avˌeva ʊn sˈolo pˈɔrto, kolleɡˈato ˌalla kˈɔsta da ʊn traɡˈetːo al ʤˈorno.
+    consistent1 : lˈizola si xjamˈava xalvˈaɾa, ˌɛra lˈuŋɡa pˈɔxi xilˈomeɖri e avˌeva ʊn sˈolo pˈɔrɖo, xolleɡˈaɖo ˌalla xˈɔsɖa da ʊn ɖraɡˈeɖːo al ʤˈorno.
+    consistent2 : lˈizola si ɡjamˈava ɡalvˈaɾa, ˌɛra lˈuŋɡa pˈɔɡi ɡilˈomeʦri e avˌeva ʊn sˈolo pˈɔrʦo, ɡolleɡˈaʦo ˌalla ɡˈɔsʦa da ʊn ʦraɡˈeʦːo al ʤˈorno.
+    consistent3 : lˈizola si kʰjamˈava kʰalvˈaɾa, ˌɛra lˈuŋɡa pˈɔkʰi kʰilˈomeθri e avˌeva ʊn sˈolo pˈɔrθo, kʰolleɡˈaθo ˌalla kʰˈɔsθa da ʊn θraɡˈeθːo al ʤˈorno.
+    inconsistent: lˈizola si kʰjamˈava ɡalvˈaɾa, ˌɛra lˈuŋɡa pˈɔxi kʰilˈomeʦri e avˌeva ʊn sˈolo pˈɔrɖo, xolleɡˈaθo ˌalla ɡˈɔsθa da ʊn θraɡˈeʦːo al ʤˈorno.
+
+[3] native      : il traɡˈetːo partˈiva ˌoɲɲi matːˈina ˌalle sˈɛtːe da pˈɔrto ferɾˈante, ˌʊna ʧitːadˈina di peskatˈori ke si trovˈava ˌalla fˈine di ˌʊna lˈuŋɡa lˈinea ferɾovjˈaria.
+    consistent1 : il ɖraɡˈeɖːo parɖˈiva ˌoɲɲi maɖːˈina ˌalle sˈɛɖːe da pˈɔrɖo ferɾˈanɖe, ˌʊna ʧiɖːadˈina di pesxaɖˈori xe si ɖrovˈava ˌalla fˈine di ˌʊna lˈuŋɡa lˈinea ferɾovjˈaria.
+    consistent2 : il ʦraɡˈeʦːo parʦˈiva ˌoɲɲi maʦːˈina ˌalle sˈɛʦːe da pˈɔrʦo ferɾˈanʦe, ˌʊna ʧiʦːadˈina di pesɡaʦˈori ɡe si ʦrovˈava ˌalla fˈine di ˌʊna lˈuŋɡa lˈinea ferɾovjˈaria.
+    consistent3 : il θraɡˈeθːo parθˈiva ˌoɲɲi maθːˈina ˌalle sˈɛθːe da pˈɔrθo ferɾˈanθe, ˌʊna ʧiθːadˈina di peskʰaθˈori kʰe si θrovˈava ˌalla fˈine di ˌʊna lˈuŋɡa lˈinea ferɾovjˈaria.
+    inconsistent: il θraɡˈeʦːo parʦˈiva ˌoɲɲi maθːˈina ˌalle sˈɛʦːe da pˈɔrθo ferɾˈanʦe, ˌʊna ʧiθːadˈina di pesxaɖˈori xe si ɖrovˈava ˌalla fˈine di ˌʊna lˈuŋɡa lˈinea ferɾovjˈaria.
+
+[4] native      : irˈɛne avˌeva prepaɾˈato il vjˈaʤːo kon atːenʦiˈone, perkˌe la pjˈanta fjorˈiva soltˈanto per trˈe setːimˈane, allinˈiʦio di mˈaʤːo.
+    consistent1 : irˈɛne avˌeva prepaɾˈaɖo il vjˈaʤːo xon aɖːenʦiˈone, perxˌe la pjˈanɖa fjorˈiva solɖˈanɖo per ɖrˈe seɖːimˈane, allinˈiʦio di mˈaʤːo.
+    consistent2 : irˈɛne avˌeva prepaɾˈaʦo il vjˈaʤːo ɡon aʦːenʦiˈone, perɡˌe la pjˈanʦa fjorˈiva solʦˈanʦo per ʦrˈe seʦːimˈane, allinˈiʦio di mˈaʤːo.
+    consistent3 : irˈɛne avˌeva prepaɾˈaθo il vjˈaʤːo kʰon aθːenʦiˈone, perkʰˌe la pjˈanθa fjorˈiva solθˈanθo per θrˈe seθːimˈane, allinˈiʦio di mˈaʤːo.
+    inconsistent: irˈɛne avˌeva prepaɾˈaɖo il vjˈaʤːo xon aɖːenʦiˈone, perɡˌe la pjˈanʦa fjorˈiva solʦˈanɖo per ɖrˈe seθːimˈane, allinˈiʦio di mˈaʤːo.
+
+[5] native      : nˈello ʣˈIno avˌeva mˈeSo bˈuste di kˈarta, ʊn kwadˈɛrno, ˌʊna pˈikːola pˈala, ˌʊna mˈakːina fotoɡrˈafika e ˌʊna kartˈina detːaʎˈata dellˈizola.
+    consistent1 : nˈello ʣˈIno avˌeva mˈeSo bˈusɖe di xˈarɖa, ʊn xwadˈɛrno, ˌʊna pˈixːola pˈala, ˌʊna mˈaxːina foɖoɡrˈafixa e ˌʊna xarɖˈina deɖːaʎˈaɖa dellˈizola.
+    consistent2 : nˈello ʣˈIno avˌeva mˈeSo bˈusʦe di ɡˈarʦa, ʊn ɡwadˈɛrno, ˌʊna pˈiɡːola pˈala, ˌʊna mˈaɡːina foʦoɡrˈafiɡa e ˌʊna ɡarʦˈina deʦːaʎˈaʦa dellˈizola.
+    consistent3 : nˈello ʣˈIno avˌeva mˈeSo bˈusθe di kʰˈarθa, ʊn kʰwadˈɛrno, ˌʊna pˈikʰːola pˈala, ˌʊna mˈakʰːina foθoɡrˈafikʰa e ˌʊna kʰarθˈina deθːaʎˈaθa dellˈizola.
+    inconsistent: nˈello ʣˈIno avˌeva mˈeSo bˈusʦe di ɡˈarɖa, ʊn kʰwadˈɛrno, ˌʊna pˈixːola pˈala, ˌʊna mˈaɡːina foθoɡrˈafiɡa e ˌʊna ɡarθˈina deθːaʎˈaθa dellˈizola.
+
+[6] native      : avˌeva prenotˈato ˌanke ˌʊna kˈamera a pˈɔrto ferɾˈante, perkˌe il trˈɛno arɾivˈava sˈɛmpre la sˈera, dˈopo la partˈɛnʦa del traɡˈetːo.
+    consistent1 : avˌeva prenoɖˈaɖo ˌanxe ˌʊna xˈamera a pˈɔrɖo ferɾˈanɖe, perxˌe il ɖrˈɛno arɾivˈava sˈɛmpre la sˈera, dˈopo la parɖˈɛnʦa del ɖraɡˈeɖːo.
+    consistent2 : avˌeva prenoʦˈaʦo ˌanɡe ˌʊna ɡˈamera a pˈɔrʦo ferɾˈanʦe, perɡˌe il ʦrˈɛno arɾivˈava sˈɛmpre la sˈera, dˈopo la parʦˈɛnʦa del ʦraɡˈeʦːo.
+    consistent3 : avˌeva prenoθˈaθo ˌankʰe ˌʊna kʰˈamera a pˈɔrθo ferɾˈanθe, perkʰˌe il θrˈɛno arɾivˈava sˈɛmpre la sˈera, dˈopo la parθˈɛnʦa del θraɡˈeθːo.
+    inconsistent: avˌeva prenoɖˈaɖo ˌanxe ˌʊna xˈamera a pˈɔrɖo ferɾˈanθe, perkʰˌe il ɖrˈɛno arɾivˈava sˈɛmpre la sˈera, dˈopo la parʦˈɛnʦa del ʦraɡˈeθːo.
+
+[7] native      : il ʤˈorno dˌella partˈɛnʦa a prˈezo il trˈɛno a bolˈoɲɲa di prˈimo matːˈino, e a kambjˈato a rˈoma per kontinʊˈare vˌɛrso sˈud.
+    consistent1 : il ʤˈorno dˌella parɖˈɛnʦa a prˈezo il ɖrˈɛno a bolˈoɲɲa di prˈimo maɖːˈino, e a xambjˈaɖo a rˈoma per xonɖinʊˈare vˌɛrso sˈud.
+    consistent2 : il ʤˈorno dˌella parʦˈɛnʦa a prˈezo il ʦrˈɛno a bolˈoɲɲa di prˈimo maʦːˈino, e a ɡambjˈaʦo a rˈoma per ɡonʦinʊˈare vˌɛrso sˈud.
+    consistent3 : il ʤˈorno dˌella parθˈɛnʦa a prˈezo il θrˈɛno a bolˈoɲɲa di prˈimo maθːˈino, e a kʰambjˈaθo a rˈoma per kʰonθinʊˈare vˌɛrso sˈud.
+    inconsistent: il ʤˈorno dˌella parʦˈɛnʦa a prˈezo il ɖrˈɛno a bolˈoɲɲa di prˈimo maɖːˈino, e a ɡambjˈaɖo a rˈoma per ɡonθinʊˈare vˌɛrso sˈud.
+
+[8] native      : a rˈoma a avˈuto meʣːˈora di tˈɛmpo, e a komprˈato ʊn panˈino e ˌʊna botːˈiʎa dˈakːwa per il rˈɛsto del vjˈaʤːo.
+    consistent1 : a rˈoma a avˈuɖo meʣːˈora di ɖˈɛmpo, e a xomprˈaɖo ʊn panˈino e ˌʊna boɖːˈiʎa dˈaxːwa per il rˈɛsɖo del vjˈaʤːo.
+    consistent2 : a rˈoma a avˈuʦo meʣːˈora di ʦˈɛmpo, e a ɡomprˈaʦo ʊn panˈino e ˌʊna boʦːˈiʎa dˈaɡːwa per il rˈɛsʦo del vjˈaʤːo.
+    consistent3 : a rˈoma a avˈuθo meʣːˈora di θˈɛmpo, e a kʰomprˈaθo ʊn panˈino e ˌʊna boθːˈiʎa dˈakʰːwa per il rˈɛsθo del vjˈaʤːo.
+    inconsistent: a rˈoma a avˈuʦo meʣːˈora di ɖˈɛmpo, e a kʰomprˈaʦo ʊn panˈino e ˌʊna boɖːˈiʎa dˈaxːwa per il rˈɛsɖo del vjˈaʤːo.
+
+[9] native      : il sekˈondo trˈɛno ˌɛra pjʊ lˈɛnto e pjʊ vˈɛkːio, e si fermˈava in kwˈazi tˈutːe le staʦiˈoni lˈuŋɡo la kˈɔsta.
+    consistent1 : il sexˈondo ɖrˈɛno ˌɛra pjʊ lˈɛnɖo e pjʊ vˈɛxːio, e si fermˈava in xwˈazi ɖˈuɖːe le sɖaʦiˈoni lˈuŋɡo la xˈɔsɖa.
+    consistent2 : il seɡˈondo ʦrˈɛno ˌɛra pjʊ lˈɛnʦo e pjʊ vˈɛɡːio, e si fermˈava in ɡwˈazi ʦˈuʦːe le sʦaʦiˈoni lˈuŋɡo la ɡˈɔsʦa.
+    consistent3 : il sekʰˈondo θrˈɛno ˌɛra pjʊ lˈɛnθo e pjʊ vˈɛkʰːio, e si fermˈava in kʰwˈazi θˈuθːe le sθaʦiˈoni lˈuŋɡo la kʰˈɔsθa.
+    inconsistent: il seɡˈondo θrˈɛno ˌɛra pjʊ lˈɛnʦo e pjʊ vˈɛxːio, e si fermˈava in ɡwˈazi θˈuʦːe le sθaʦiˈoni lˈuŋɡo la kʰˈɔsɖa.
+
+[10] native      : nel sˌʊo vaɡˈone ʧˈɛrano pˈɔki paSeʤːˈɛri: ˌʊna kˈɔpːia di tʊrˈisti kon ˌʊna ɡrˈande valˈiʤa e ʊn wˈɔmo ke leʤːˈɛva il ʤornˈale.
+    consistent1 : nel sˌʊo vaɡˈone ʧˈɛrano pˈɔxi paSeʤːˈɛri: ˌʊna xˈɔpːia di ɖʊrˈisɖi xon ˌʊna ɡrˈande valˈiʤa e ʊn wˈɔmo xe leʤːˈɛva il ʤornˈale.
+    consistent2 : nel sˌʊo vaɡˈone ʧˈɛrano pˈɔɡi paSeʤːˈɛri: ˌʊna ɡˈɔpːia di ʦʊrˈisʦi ɡon ˌʊna ɡrˈande valˈiʤa e ʊn wˈɔmo ɡe leʤːˈɛva il ʤornˈale.
+    consistent3 : nel sˌʊo vaɡˈone ʧˈɛrano pˈɔkʰi paSeʤːˈɛri: ˌʊna kʰˈɔpːia di θʊrˈisθi kʰon ˌʊna ɡrˈande valˈiʤa e ʊn wˈɔmo kʰe leʤːˈɛva il ʤornˈale.
+    inconsistent: nel sˌʊo vaɡˈone ʧˈɛrano pˈɔkʰi paSeʤːˈɛri: ˌʊna kʰˈɔpːia di ʦʊrˈisɖi ɡon ˌʊna ɡrˈande valˈiʤa e ʊn wˈɔmo xe leʤːˈɛva il ʤornˈale.
+
+[11] native      : dal finestrˈino si vedˈevano kˈampi di ɡrˈano, ʊlivˈɛti ˈeː, ˌoɲɲi tˈanto, ˌʊna strˈiʃa di mˈare blˈu djˈɛtro le kollˈine.
+    consistent1 : dal finesɖrˈino si vedˈevano xˈampi di ɡrˈano, ʊlivˈɛɖi ˈeː, ˌoɲɲi ɖˈanɖo, ˌʊna sɖrˈiʃa di mˈare blˈu djˈɛɖro le xollˈine.
+    consistent2 : dal finesʦrˈino si vedˈevano ɡˈampi di ɡrˈano, ʊlivˈɛʦi ˈeː, ˌoɲɲi ʦˈanʦo, ˌʊna sʦrˈiʃa di mˈare blˈu djˈɛʦro le ɡollˈine.
+    consistent3 : dal finesθrˈino si vedˈevano kʰˈampi di ɡrˈano, ʊlivˈɛθi ˈeː, ˌoɲɲi θˈanθo, ˌʊna sθrˈiʃa di mˈare blˈu djˈɛθro le kʰollˈine.
+    inconsistent: dal finesʦrˈino si vedˈevano ɡˈampi di ɡrˈano, ʊlivˈɛθi ˈeː, ˌoɲɲi θˈanɖo, ˌʊna sʦrˈiʃa di mˈare blˈu djˈɛɖro le kʰollˈine.
+
+[12] native      : irˈɛne a paSˈato il vjˈaʤːo a rilˈeʤːere i sʊˌɔi apːˈunti e a kontrollˈare sˌʊlla kartˈina i pˈunti dˈove la pjˈanta ˌɛra stˈata trovˈata.
+    consistent1 : irˈɛne a paSˈaɖo il vjˈaʤːo a rilˈeʤːere i sʊˌɔi apːˈunɖi e a xonɖrollˈare sˌʊlla xarɖˈina i pˈunɖi dˈove la pjˈanɖa ˌɛra sɖˈaɖa ɖrovˈaɖa.
+    consistent2 : irˈɛne a paSˈaʦo il vjˈaʤːo a rilˈeʤːere i sʊˌɔi apːˈunʦi e a ɡonʦrollˈare sˌʊlla ɡarʦˈina i pˈunʦi dˈove la pjˈanʦa ˌɛra sʦˈaʦa ʦrovˈaʦa.
+    consistent3 : irˈɛne a paSˈaθo il vjˈaʤːo a rilˈeʤːere i sʊˌɔi apːˈunθi e a kʰonθrollˈare sˌʊlla kʰarθˈina i pˈunθi dˈove la pjˈanθa ˌɛra sθˈaθa θrovˈaθa.
+    inconsistent: irˈɛne a paSˈaθo il vjˈaʤːo a rilˈeʤːere i sʊˌɔi apːˈunɖi e a ɡonʦrollˈare sˌʊlla xarθˈina i pˈunʦi dˈove la pjˈanθa ˌɛra sʦˈaɖa ɖrovˈaɖa.
+
+[13] native      : sekˈondo ʎi stˈudi preʧedˈɛnti, la pjˈanta kreʃˈɛva sopratːˈutːo sˌʊlle rˈɔʧːe dˌella kˈɔsta nˈɔrd, espˈɔste al vˈɛnto e lontˈane dˌalle spjˈaʤːe.
+    consistent1 : sexˈondo ʎi sɖˈudi preʧedˈɛnɖi, la pjˈanɖa xreʃˈɛva sopraɖːˈuɖːo sˌʊlle rˈɔʧːe dˌella xˈɔsɖa nˈɔrd, espˈɔsɖe al vˈɛnɖo e lonɖˈane dˌalle spjˈaʤːe.
+    consistent2 : seɡˈondo ʎi sʦˈudi preʧedˈɛnʦi, la pjˈanʦa ɡreʃˈɛva sopraʦːˈuʦːo sˌʊlle rˈɔʧːe dˌella ɡˈɔsʦa nˈɔrd, espˈɔsʦe al vˈɛnʦo e lonʦˈane dˌalle spjˈaʤːe.
+    consistent3 : sekʰˈondo ʎi sθˈudi preʧedˈɛnθi, la pjˈanθa kʰreʃˈɛva sopraθːˈuθːo sˌʊlle rˈɔʧːe dˌella kʰˈɔsθa nˈɔrd, espˈɔsθe al vˈɛnθo e lonθˈane dˌalle spjˈaʤːe.
+    inconsistent: sekʰˈondo ʎi sθˈudi preʧedˈɛnθi, la pjˈanɖa xreʃˈɛva sopraθːˈuθːo sˌʊlle rˈɔʧːe dˌella xˈɔsʦa nˈɔrd, espˈɔsɖe al vˈɛnθo e lonθˈane dˌalle spjˈaʤːe.
+
+[14] native      : il trˈɛno e arɾivˈato a pˈɔrto ferɾˈante vˌɛrso le sˈɛtːe di sˈera, kwˈando il sˈole ˌɛra ʤˈa bˈaSo sˈopra il mˈare.
+    consistent1 : il ɖrˈɛno e arɾivˈaɖo a pˈɔrɖo ferɾˈanɖe vˌɛrso le sˈɛɖːe di sˈera, xwˈando il sˈole ˌɛra ʤˈa bˈaSo sˈopra il mˈare.
+    consistent2 : il ʦrˈɛno e arɾivˈaʦo a pˈɔrʦo ferɾˈanʦe vˌɛrso le sˈɛʦːe di sˈera, ɡwˈando il sˈole ˌɛra ʤˈa bˈaSo sˈopra il mˈare.
+    consistent3 : il θrˈɛno e arɾivˈaθo a pˈɔrθo ferɾˈanθe vˌɛrso le sˈɛθːe di sˈera, kʰwˈando il sˈole ˌɛra ʤˈa bˈaSo sˈopra il mˈare.
+    inconsistent: il ɖrˈɛno e arɾivˈaʦo a pˈɔrʦo ferɾˈanɖe vˌɛrso le sˈɛθːe di sˈera, ɡwˈando il sˈole ˌɛra ʤˈa bˈaSo sˈopra il mˈare.
+
+[15] native      : la staʦiˈone ˌɛra pˈikːola e kwˈazi vʊˈɔta, kon ˌʊna sˈola pankˈina e ʊn orolˈoʤo fˈermo da mˈolto tˈɛmpo sˌʊlla stˈeSa ˈora.
+    consistent1 : la sɖaʦiˈone ˌɛra pˈixːola e xwˈazi vʊˈɔɖa, xon ˌʊna sˈola panxˈina e ʊn orolˈoʤo fˈermo da mˈolɖo ɖˈɛmpo sˌʊlla sɖˈeSa ˈora.
+    consistent2 : la sʦaʦiˈone ˌɛra pˈiɡːola e ɡwˈazi vʊˈɔʦa, ɡon ˌʊna sˈola panɡˈina e ʊn orolˈoʤo fˈermo da mˈolʦo ʦˈɛmpo sˌʊlla sʦˈeSa ˈora.
+    consistent3 : la sθaʦiˈone ˌɛra pˈikʰːola e kʰwˈazi vʊˈɔθa, kʰon ˌʊna sˈola pankʰˈina e ʊn orolˈoʤo fˈermo da mˈolθo θˈɛmpo sˌʊlla sθˈeSa ˈora.
+    inconsistent: la sɖaʦiˈone ˌɛra pˈiɡːola e kʰwˈazi vʊˈɔɖa, xon ˌʊna sˈola pankʰˈina e ʊn orolˈoʤo fˈermo da mˈolʦo ʦˈɛmpo sˌʊlla sʦˈeSa ˈora.
+
+[16] native      : irˈɛne a kamminˈato fˈino al pˈɔrto, dˈove avˌeva prenotˈato ˌʊna kˈamera in ˌʊna pensjˈone kon le finˈɛstre sˌʊlle bˈarke dˌA peskatˈori.
+    consistent1 : irˈɛne a xamminˈaɖo fˈino al pˈɔrɖo, dˈove avˌeva prenoɖˈaɖo ˌʊna xˈamera in ˌʊna pensjˈone xon le finˈɛsɖre sˌʊlle bˈarxe dˌA pesxaɖˈori.
+    consistent2 : irˈɛne a ɡamminˈaʦo fˈino al pˈɔrʦo, dˈove avˌeva prenoʦˈaʦo ˌʊna ɡˈamera in ˌʊna pensjˈone ɡon le finˈɛsʦre sˌʊlle bˈarɡe dˌA pesɡaʦˈori.
+    consistent3 : irˈɛne a kʰamminˈaθo fˈino al pˈɔrθo, dˈove avˌeva prenoθˈaθo ˌʊna kʰˈamera in ˌʊna pensjˈone kʰon le finˈɛsθre sˌʊlle bˈarkʰe dˌA peskʰaθˈori.
+    inconsistent: irˈɛne a xamminˈaɖo fˈino al pˈɔrʦo, dˈove avˌeva prenoʦˈaɖo ˌʊna xˈamera in ˌʊna pensjˈone xon le finˈɛsʦre sˌʊlle bˈarxe dˌA peskʰaθˈori.
+
+[17] native      : le kˈaze ˈɛrano bˈaSe e kolorˈate, e lˈuŋɡo il pˈɔrto ʧˈɛrano pˈikːoli neɡˈɔʦi ke vendˈevano rˈeti, kˈɔrde e atːrˈeʦːi per le bˈarke.
+    consistent1 : le xˈaze ˈɛrano bˈaSe e xolorˈaɖe, e lˈuŋɡo il pˈɔrɖo ʧˈɛrano pˈixːoli neɡˈɔʦi xe vendˈevano rˈeɖi, xˈɔrde e aɖːrˈeʦːi per le bˈarxe.
+    consistent2 : le ɡˈaze ˈɛrano bˈaSe e ɡolorˈaʦe, e lˈuŋɡo il pˈɔrʦo ʧˈɛrano pˈiɡːoli neɡˈɔʦi ɡe vendˈevano rˈeʦi, ɡˈɔrde e aʦːrˈeʦːi per le bˈarɡe.
+    consistent3 : le kʰˈaze ˈɛrano bˈaSe e kʰolorˈaθe, e lˈuŋɡo il pˈɔrθo ʧˈɛrano pˈikʰːoli neɡˈɔʦi kʰe vendˈevano rˈeθi, kʰˈɔrde e aθːrˈeʦːi per le bˈarkʰe.
+    inconsistent: le xˈaze ˈɛrano bˈaSe e xolorˈaθe, e lˈuŋɡo il pˈɔrɖo ʧˈɛrano pˈixːoli neɡˈɔʦi kʰe vendˈevano rˈeʦi, ɡˈɔrde e aθːrˈeʦːi per le bˈarkʰe.
+
+[18] native      : la proprietˈaria dˌella pensjˈone le a dˈato la kjˈave e le a spjeɡˈato dˈove si komprˈava il biʎˈetːo per il traɡˈetːo del matːˈino.
+    consistent1 : la proprieɖˈaria dˌella pensjˈone le a dˈaɖo la xjˈave e le a spjeɡˈaɖo dˈove si xomprˈava il biʎˈeɖːo per il ɖraɡˈeɖːo del maɖːˈino.
+    consistent2 : la proprieʦˈaria dˌella pensjˈone le a dˈaʦo la ɡjˈave e le a spjeɡˈaʦo dˈove si ɡomprˈava il biʎˈeʦːo per il ʦraɡˈeʦːo del maʦːˈino.
+    consistent3 : la proprieθˈaria dˌella pensjˈone le a dˈaθo la kʰjˈave e le a spjeɡˈaθo dˈove si kʰomprˈava il biʎˈeθːo per il θraɡˈeθːo del maθːˈino.
+    inconsistent: la proprieɖˈaria dˌella pensjˈone le a dˈaɖo la ɡjˈave e le a spjeɡˈaʦo dˈove si ɡomprˈava il biʎˈeθːo per il θraɡˈeθːo del maɖːˈino.
+
+[19] native      : la biʎetːerˈia si trovˈava in ˌʊna kazˈetːa bjˈanka viʧˈino al mˈɔlo, e aprˈiva meʣːˈora prˈima dˌella partˈɛnʦa dˌella nˈave.
+    consistent1 : la biʎeɖːerˈia si ɖrovˈava in ˌʊna xazˈeɖːa bjˈanxa viʧˈino al mˈɔlo, e aprˈiva meʣːˈora prˈima dˌella parɖˈɛnʦa dˌella nˈave.
+    consistent2 : la biʎeʦːerˈia si ʦrovˈava in ˌʊna ɡazˈeʦːa bjˈanɡa viʧˈino al mˈɔlo, e aprˈiva meʣːˈora prˈima dˌella parʦˈɛnʦa dˌella nˈave.
+    consistent3 : la biʎeθːerˈia si θrovˈava in ˌʊna kʰazˈeθːa bjˈankʰa viʧˈino al mˈɔlo, e aprˈiva meʣːˈora prˈima dˌella parθˈɛnʦa dˌella nˈave.
+    inconsistent: la biʎeʦːerˈia si ʦrovˈava in ˌʊna kʰazˈeɖːa bjˈanxa viʧˈino al mˈɔlo, e aprˈiva meʣːˈora prˈima dˌella parʦˈɛnʦa dˌella nˈave.
+
+[20] native      : prˈima di ʧˈena irˈɛne a fˈatːo ˌʊna paSeʤːˈata sʊl mˈɔlo, e da lˈi a vˈisto alloriʣːˈonte la sˈaɡoma skˈura dellˈizola.
+    consistent1 : prˈima di ʧˈena irˈɛne a fˈaɖːo ˌʊna paSeʤːˈaɖa sʊl mˈɔlo, e da lˈi a vˈisɖo alloriʣːˈonɖe la sˈaɡoma sxˈura dellˈizola.
+    consistent2 : prˈima di ʧˈena irˈɛne a fˈaʦːo ˌʊna paSeʤːˈaʦa sʊl mˈɔlo, e da lˈi a vˈisʦo alloriʣːˈonʦe la sˈaɡoma sɡˈura dellˈizola.
+    consistent3 : prˈima di ʧˈena irˈɛne a fˈaθːo ˌʊna paSeʤːˈaθa sʊl mˈɔlo, e da lˈi a vˈisθo alloriʣːˈonθe la sˈaɡoma skʰˈura dellˈizola.
+    inconsistent: prˈima di ʧˈena irˈɛne a fˈaʦːo ˌʊna paSeʤːˈaɖa sʊl mˈɔlo, e da lˈi a vˈisɖo alloriʣːˈonθe la sˈaɡoma sɡˈura dellˈizola.
+
+[21] native      : kalvˈaɾa sembrˈava viʧˈina, ma la proprietˈaria le avˌeva dˈetːo ke il traɡˈetːo impjeɡˈava kwˈazi dˈue ˈore per arɾivˈare.
+    consistent1 : xalvˈaɾa sembrˈava viʧˈina, ma la proprieɖˈaria le avˌeva dˈeɖːo xe il ɖraɡˈeɖːo impjeɡˈava xwˈazi dˈue ˈore per arɾivˈare.
+    consistent2 : ɡalvˈaɾa sembrˈava viʧˈina, ma la proprieʦˈaria le avˌeva dˈeʦːo ɡe il ʦraɡˈeʦːo impjeɡˈava ɡwˈazi dˈue ˈore per arɾivˈare.
+    consistent3 : kʰalvˈaɾa sembrˈava viʧˈina, ma la proprieθˈaria le avˌeva dˈeθːo kʰe il θraɡˈeθːo impjeɡˈava kʰwˈazi dˈue ˈore per arɾivˈare.
+    inconsistent: kʰalvˈaɾa sembrˈava viʧˈina, ma la proprieʦˈaria le avˌeva dˈeɖːo kʰe il θraɡˈeθːo impjeɡˈava kʰwˈazi dˈue ˈore per arɾivˈare.
+
+[22] native      : kwˌella sˈera il vˈɛnto a kominʧˈato a soffjˈare da nˈɔrd, prˈima pjˈano e pˈɔi sˈɛmpre pjʊ fˈɔrte, e le bˈarke nel pˈɔrto si mʊovˈevano mˈolto.
+    consistent1 : xwˌella sˈera il vˈɛnɖo a xominʧˈaɖo a soffjˈare da nˈɔrd, prˈima pjˈano e pˈɔi sˈɛmpre pjʊ fˈɔrɖe, e le bˈarxe nel pˈɔrɖo si mʊovˈevano mˈolɖo.
+    consistent2 : ɡwˌella sˈera il vˈɛnʦo a ɡominʧˈaʦo a soffjˈare da nˈɔrd, prˈima pjˈano e pˈɔi sˈɛmpre pjʊ fˈɔrʦe, e le bˈarɡe nel pˈɔrʦo si mʊovˈevano mˈolʦo.
+    consistent3 : kʰwˌella sˈera il vˈɛnθo a kʰominʧˈaθo a soffjˈare da nˈɔrd, prˈima pjˈano e pˈɔi sˈɛmpre pjʊ fˈɔrθe, e le bˈarkʰe nel pˈɔrθo si mʊovˈevano mˈolθo.
+    inconsistent: kʰwˌella sˈera il vˈɛnɖo a ɡominʧˈaɖo a soffjˈare da nˈɔrd, prˈima pjˈano e pˈɔi sˈɛmpre pjʊ fˈɔrʦe, e le bˈarxe nel pˈɔrʦo si mʊovˈevano mˈolθo.
+
+[23] native      : dˌalla finˈɛstra dˌella kˈamera si sentˈivano soltˈanto il vˈɛnto e le kˈɔrde dˌelle bˈarke ke batːˈevano kˌontro ʎi ˈalberi di lˈeɲɲo.
+    consistent1 : dˌalla finˈɛsɖra dˌella xˈamera si senɖˈivano solɖˈanɖo il vˈɛnɖo e le xˈɔrde dˌelle bˈarxe xe baɖːˈevano xˌonɖro ʎi ˈalberi di lˈeɲɲo.
+    consistent2 : dˌalla finˈɛsʦra dˌella ɡˈamera si senʦˈivano solʦˈanʦo il vˈɛnʦo e le ɡˈɔrde dˌelle bˈarɡe ɡe baʦːˈevano ɡˌonʦro ʎi ˈalberi di lˈeɲɲo.
+    consistent3 : dˌalla finˈɛsθra dˌella kʰˈamera si senθˈivano solθˈanθo il vˈɛnθo e le kʰˈɔrde dˌelle bˈarkʰe kʰe baθːˈevano kʰˌonθro ʎi ˈalberi di lˈeɲɲo.
+    inconsistent: dˌalla finˈɛsɖra dˌella kʰˈamera si senʦˈivano solʦˈanθo il vˈɛnθo e le ɡˈɔrde dˌelle bˈarkʰe xe baɖːˈevano kʰˌonʦro ʎi ˈalberi di lˈeɲɲo.
+
+[24] native      : irˈɛne e andˈata a dormˈire prˈɛsto, perkˌe volˈɛva ˈɛSere ˌalla biʎetːerˈia ˌalle sˌɛi e mˈɛʣːa, prˈima dˌeʎi ˈaltri paSeʤːˈɛri.
+    consistent1 : irˈɛne e andˈaɖa a dormˈire prˈɛsɖo, perxˌe volˈɛva ˈɛSere ˌalla biʎeɖːerˈia ˌalle sˌɛi e mˈɛʣːa, prˈima dˌeʎi ˈalɖri paSeʤːˈɛri.
+    consistent2 : irˈɛne e andˈaʦa a dormˈire prˈɛsʦo, perɡˌe volˈɛva ˈɛSere ˌalla biʎeʦːerˈia ˌalle sˌɛi e mˈɛʣːa, prˈima dˌeʎi ˈalʦri paSeʤːˈɛri.
+    consistent3 : irˈɛne e andˈaθa a dormˈire prˈɛsθo, perkʰˌe volˈɛva ˈɛSere ˌalla biʎeθːerˈia ˌalle sˌɛi e mˈɛʣːa, prˈima dˌeʎi ˈalθri paSeʤːˈɛri.
+    inconsistent: irˈɛne e andˈaʦa a dormˈire prˈɛsθo, perxˌe volˈɛva ˈɛSere ˌalla biʎeʦːerˈia ˌalle sˌɛi e mˈɛʣːa, prˈima dˌeʎi ˈalʦri paSeʤːˈɛri.
+
+[25] native      : il matːˈino seɡwˈɛnte, kwˈando e arɾivˈata al mˈɔlo, a trovˈato ʊn fˈɔʎo atːakːˈato ˌalla pˈɔrta dˌella biʎetːerˈia.
+    consistent1 : il maɖːˈino seɡwˈɛnɖe, xwˈando e arɾivˈaɖa al mˈɔlo, a ɖrovˈaɖo ʊn fˈɔʎo aɖːaxːˈaɖo ˌalla pˈɔrɖa dˌella biʎeɖːerˈia.
+    consistent2 : il maʦːˈino seɡwˈɛnʦe, ɡwˈando e arɾivˈaʦa al mˈɔlo, a ʦrovˈaʦo ʊn fˈɔʎo aʦːaɡːˈaʦo ˌalla pˈɔrʦa dˌella biʎeʦːerˈia.
+    consistent3 : il maθːˈino seɡwˈɛnθe, kʰwˈando e arɾivˈaθa al mˈɔlo, a θrovˈaθo ʊn fˈɔʎo aθːakʰːˈaθo ˌalla pˈɔrθa dˌella biʎeθːerˈia.
+    inconsistent: il maθːˈino seɡwˈɛnɖe, kʰwˈando e arɾivˈaɖa al mˈɔlo, a ɖrovˈaʦo ʊn fˈɔʎo aθːaxːˈaɖo ˌalla pˈɔrθa dˌella biʎeɖːerˈia.
+
+[26] native      : sʊl fˈɔʎo ʧˈɛra skrˈitːo ke il traɡˈetːo per kalvˈaɾa non partˈiva, a kˈaʊza del mˈare aʤitˈato e del vˈɛnto fˈɔrte.
+    consistent1 : sʊl fˈɔʎo ʧˈɛra sxrˈiɖːo xe il ɖraɡˈeɖːo per xalvˈaɾa non parɖˈiva, a xˈaʊza del mˈare aʤiɖˈaɖo e del vˈɛnɖo fˈɔrɖe.
+    consistent2 : sʊl fˈɔʎo ʧˈɛra sɡrˈiʦːo ɡe il ʦraɡˈeʦːo per ɡalvˈaɾa non parʦˈiva, a ɡˈaʊza del mˈare aʤiʦˈaʦo e del vˈɛnʦo fˈɔrʦe.
+    consistent3 : sʊl fˈɔʎo ʧˈɛra skʰrˈiθːo kʰe il θraɡˈeθːo per kʰalvˈaɾa non parθˈiva, a kʰˈaʊza del mˈare aʤiθˈaθo e del vˈɛnθo fˈɔrθe.
+    inconsistent: sʊl fˈɔʎo ʧˈɛra sɡrˈiʦːo ɡe il ʦraɡˈeʦːo per kʰalvˈaɾa non parɖˈiva, a kʰˈaʊza del mˈare aʤiɖˈaʦo e del vˈɛnθo fˈɔrɖe.
+
+[27] native      : ʊn impjeɡˈato e ʊʃˈito dˌalla kazˈetːa e a spjeɡˈato aj pˈɔki paSeʤːˈɛri ke il traɡˈetːo non vjaʤːˈava kwˈando le ˈonde sʊperˈavano i dˈue mˈɛtri.
+    consistent1 : ʊn impjeɡˈaɖo e ʊʃˈiɖo dˌalla xazˈeɖːa e a spjeɡˈaɖo aj pˈɔxi paSeʤːˈɛri xe il ɖraɡˈeɖːo non vjaʤːˈava xwˈando le ˈonde sʊperˈavano i dˈue mˈɛɖri.
+    consistent2 : ʊn impjeɡˈaʦo e ʊʃˈiʦo dˌalla ɡazˈeʦːa e a spjeɡˈaʦo aj pˈɔɡi paSeʤːˈɛri ɡe il ʦraɡˈeʦːo non vjaʤːˈava ɡwˈando le ˈonde sʊperˈavano i dˈue mˈɛʦri.
+    consistent3 : ʊn impjeɡˈaθo e ʊʃˈiθo dˌalla kʰazˈeθːa e a spjeɡˈaθo aj pˈɔkʰi paSeʤːˈɛri kʰe il θraɡˈeθːo non vjaʤːˈava kʰwˈando le ˈonde sʊperˈavano i dˈue mˈɛθri.
+    inconsistent: ʊn impjeɡˈaɖo e ʊʃˈiθo dˌalla xazˈeʦːa e a spjeɡˈaθo aj pˈɔkʰi paSeʤːˈɛri xe il ɖraɡˈeɖːo non vjaʤːˈava kʰwˈando le ˈonde sʊperˈavano i dˈue mˈɛθri.
+
+[28] native      : "domˈani il vˈɛnto dovrˈɛbːe kalˈare, ma ˈɔʤːi neSˌʊna nˈave ɡrˈande pʊˈɔ entrˈare nel pˈɔrto dellˈizola", a dˈetːo limpjeɡˈato.
+    consistent1 : "domˈani il vˈɛnɖo dovrˈɛbːe xalˈare, ma ˈɔʤːi neSˌʊna nˈave ɡrˈande pʊˈɔ enɖrˈare nel pˈɔrɖo dellˈizola", a dˈeɖːo limpjeɡˈaɖo.
+    consistent2 : "domˈani il vˈɛnʦo dovrˈɛbːe ɡalˈare, ma ˈɔʤːi neSˌʊna nˈave ɡrˈande pʊˈɔ enʦrˈare nel pˈɔrʦo dellˈizola", a dˈeʦːo limpjeɡˈaʦo.
+    consistent3 : "domˈani il vˈɛnθo dovrˈɛbːe kʰalˈare, ma ˈɔʤːi neSˌʊna nˈave ɡrˈande pʊˈɔ enθrˈare nel pˈɔrθo dellˈizola", a dˈeθːo limpjeɡˈaθo.
+    inconsistent: "domˈani il vˈɛnθo dovrˈɛbːe ɡalˈare, ma ˈɔʤːi neSˌʊna nˈave ɡrˈande pʊˈɔ enɖrˈare nel pˈɔrθo dellˈizola", a dˈeθːo limpjeɡˈaʦo.
+
+[29] native      : ʎi ˈaltri paSeʤːˈɛri, kwˈazi tˈutːi abitˈanti dellˈizola, ˌanno deʧˈizo di aspetːˈare il ʤˈorno seɡwˈɛnte e sˌono tornˈati vˌɛrso il paˈeze.
+    consistent1 : ʎi ˈalɖri paSeʤːˈɛri, xwˈazi ɖˈuɖːi abiɖˈanɖi dellˈizola, ˌanno deʧˈizo di aspeɖːˈare il ʤˈorno seɡwˈɛnɖe e sˌono ɖornˈaɖi vˌɛrso il paˈeze.
+    consistent2 : ʎi ˈalʦri paSeʤːˈɛri, ɡwˈazi ʦˈuʦːi abiʦˈanʦi dellˈizola, ˌanno deʧˈizo di aspeʦːˈare il ʤˈorno seɡwˈɛnʦe e sˌono ʦornˈaʦi vˌɛrso il paˈeze.
+    consistent3 : ʎi ˈalθri paSeʤːˈɛri, kʰwˈazi θˈuθːi abiθˈanθi dellˈizola, ˌanno deʧˈizo di aspeθːˈare il ʤˈorno seɡwˈɛnθe e sˌono θornˈaθi vˌɛrso il paˈeze.
+    inconsistent: ʎi ˈalθri paSeʤːˈɛri, ɡwˈazi ɖˈuθːi abiɖˈanʦi dellˈizola, ˌanno deʧˈizo di aspeθːˈare il ʤˈorno seɡwˈɛnɖe e sˌono ɖornˈaɖi vˌɛrso il paˈeze.
+
+[30] native      : irˈɛne a kjˈɛsto se ezistˈevano ˈaltri mˈɔdi per arɾivˈare a kalvˈaɾa nˈella stˈeSa ʤornˈata, ˌanke kon ʊn vjˈaʤːo pjʊ lˈuŋɡo.
+    consistent1 : irˈɛne a xjˈɛsɖo se ezisɖˈevano ˈalɖri mˈɔdi per arɾivˈare a xalvˈaɾa nˈella sɖˈeSa ʤornˈaɖa, ˌanxe xon ʊn vjˈaʤːo pjʊ lˈuŋɡo.
+    consistent2 : irˈɛne a ɡjˈɛsʦo se ezisʦˈevano ˈalʦri mˈɔdi per arɾivˈare a ɡalvˈaɾa nˈella sʦˈeSa ʤornˈaʦa, ˌanɡe ɡon ʊn vjˈaʤːo pjʊ lˈuŋɡo.
+    consistent3 : irˈɛne a kʰjˈɛsθo se ezisθˈevano ˈalθri mˈɔdi per arɾivˈare a kʰalvˈaɾa nˈella sθˈeSa ʤornˈaθa, ˌankʰe kʰon ʊn vjˈaʤːo pjʊ lˈuŋɡo.
+    inconsistent: irˈɛne a ɡjˈɛsɖo se ezisʦˈevano ˈalθri mˈɔdi per arɾivˈare a xalvˈaɾa nˈella sʦˈeSa ʤornˈaɖa, ˌanɡe kʰon ʊn vjˈaʤːo pjʊ lˈuŋɡo.
+
+[31] native      : limpjeɡˈato a pensˈato per kwˈalke sekˈondo, pˈɔi a dˈetːo ke sˌʊlla kˈɔsta ʧˈɛra ʊn ˈaltro pˈikːolo pˈɔrto, pjʊ a sˈud, kjamˈato marˈina di skˈɔʎo.
+    consistent1 : limpjeɡˈaɖo a pensˈaɖo per xwˈalxe sexˈondo, pˈɔi a dˈeɖːo xe sˌʊlla xˈɔsɖa ʧˈɛra ʊn ˈalɖro pˈixːolo pˈɔrɖo, pjʊ a sˈud, xjamˈaɖo marˈina di sxˈɔʎo.
+    consistent2 : limpjeɡˈaʦo a pensˈaʦo per ɡwˈalɡe seɡˈondo, pˈɔi a dˈeʦːo ɡe sˌʊlla ɡˈɔsʦa ʧˈɛra ʊn ˈalʦro pˈiɡːolo pˈɔrʦo, pjʊ a sˈud, ɡjamˈaʦo marˈina di sɡˈɔʎo.
+    consistent3 : limpjeɡˈaθo a pensˈaθo per kʰwˈalkʰe sekʰˈondo, pˈɔi a dˈeθːo kʰe sˌʊlla kʰˈɔsθa ʧˈɛra ʊn ˈalθro pˈikʰːolo pˈɔrθo, pjʊ a sˈud, kʰjamˈaθo marˈina di skʰˈɔʎo.
+    inconsistent: limpjeɡˈaθo a pensˈaɖo per ɡwˈalxe sexˈondo, pˈɔi a dˈeθːo ɡe sˌʊlla xˈɔsθa ʧˈɛra ʊn ˈalʦro pˈiɡːolo pˈɔrɖo, pjʊ a sˈud, xjamˈaθo marˈina di skʰˈɔʎo.
+
+[32] native      : da lˈi, a vˈɔlte, partˈivano bˈarke privˈate per lˈizola, perkˌe il trˈatːo di mˈare ˌɛra pjʊ kˈorto e pjʊ ripaɾˈato dal vˈɛnto di nˈɔrd.
+    consistent1 : da lˈi, a vˈɔlɖe, parɖˈivano bˈarxe privˈaɖe per lˈizola, perxˌe il ɖrˈaɖːo di mˈare ˌɛra pjʊ xˈorɖo e pjʊ ripaɾˈaɖo dal vˈɛnɖo di nˈɔrd.
+    consistent2 : da lˈi, a vˈɔlʦe, parʦˈivano bˈarɡe privˈaʦe per lˈizola, perɡˌe il ʦrˈaʦːo di mˈare ˌɛra pjʊ ɡˈorʦo e pjʊ ripaɾˈaʦo dal vˈɛnʦo di nˈɔrd.
+    consistent3 : da lˈi, a vˈɔlθe, parθˈivano bˈarkʰe privˈaθe per lˈizola, perkʰˌe il θrˈaθːo di mˈare ˌɛra pjʊ kʰˈorθo e pjʊ ripaɾˈaθo dal vˈɛnθo di nˈɔrd.
+    inconsistent: da lˈi, a vˈɔlʦe, parθˈivano bˈarɡe privˈaɖe per lˈizola, perxˌe il ɖrˈaθːo di mˈare ˌɛra pjʊ kʰˈorθo e pjʊ ripaɾˈaθo dal vˈɛnɖo di nˈɔrd.
+
+[33] native      : a aʤːˈunto ke ʊn ˈaːʊtobʊs dˌella lˈinea kostiˈɛra paSˈava davˈanti al pˈɔrto ˌalle ˈɔtːo e ʊn kwˈarto, e arɾivˈava a marˈina di skˈɔʎo in ʊnˈora.
+    consistent1 : a aʤːˈunɖo xe ʊn ˈaːʊɖobʊs dˌella lˈinea xosɖiˈɛra paSˈava davˈanɖi al pˈɔrɖo ˌalle ˈɔɖːo e ʊn xwˈarɖo, e arɾivˈava a marˈina di sxˈɔʎo in ʊnˈora.
+    consistent2 : a aʤːˈunʦo ɡe ʊn ˈaːʊʦobʊs dˌella lˈinea ɡosʦiˈɛra paSˈava davˈanʦi al pˈɔrʦo ˌalle ˈɔʦːo e ʊn ɡwˈarʦo, e arɾivˈava a marˈina di sɡˈɔʎo in ʊnˈora.
+    consistent3 : a aʤːˈunθo kʰe ʊn ˈaːʊθobʊs dˌella lˈinea kʰosθiˈɛra paSˈava davˈanθi al pˈɔrθo ˌalle ˈɔθːo e ʊn kʰwˈarθo, e arɾivˈava a marˈina di skʰˈɔʎo in ʊnˈora.
+    inconsistent: a aʤːˈunɖo xe ʊn ˈaːʊθobʊs dˌella lˈinea kʰosʦiˈɛra paSˈava davˈanʦi al pˈɔrɖo ˌalle ˈɔθːo e ʊn kʰwˈarθo, e arɾivˈava a marˈina di skʰˈɔʎo in ʊnˈora.
+
+[34] native      : irˈɛne a riŋɡraʦjˈato, a komprˈato ʊn biʎˈetːo per lˈaːʊtobʊs nel bˈar del pˈɔrto e si e sedˈuta ad aspetːˈare ˌalla fermˈata.
+    consistent1 : irˈɛne a riŋɡraʦjˈaɖo, a xomprˈaɖo ʊn biʎˈeɖːo per lˈaːʊɖobʊs nel bˈar del pˈɔrɖo e si e sedˈuɖa ad aspeɖːˈare ˌalla fermˈaɖa.
+    consistent2 : irˈɛne a riŋɡraʦjˈaʦo, a ɡomprˈaʦo ʊn biʎˈeʦːo per lˈaːʊʦobʊs nel bˈar del pˈɔrʦo e si e sedˈuʦa ad aspeʦːˈare ˌalla fermˈaʦa.
+    consistent3 : irˈɛne a riŋɡraʦjˈaθo, a kʰomprˈaθo ʊn biʎˈeθːo per lˈaːʊθobʊs nel bˈar del pˈɔrθo e si e sedˈuθa ad aspeθːˈare ˌalla fermˈaθa.
+    inconsistent: irˈɛne a riŋɡraʦjˈaθo, a xomprˈaθo ʊn biʎˈeɖːo per lˈaːʊθobʊs nel bˈar del pˈɔrθo e si e sedˈuθa ad aspeθːˈare ˌalla fermˈaɖa.
+
+[35] native      : lˈaːʊtobʊs ˌɛra pˈikːolo e blˈu, e ˌalle ˈɔtːo e ʊn kwˈarto si e fermˈato davˈanti al pˈɔrto kon ˌʊna preʧiziˈone ke irˈɛne non si aspetːˈava.
+    consistent1 : lˈaːʊɖobʊs ˌɛra pˈixːolo e blˈu, e ˌalle ˈɔɖːo e ʊn xwˈarɖo si e fermˈaɖo davˈanɖi al pˈɔrɖo xon ˌʊna preʧiziˈone xe irˈɛne non si aspeɖːˈava.
+    consistent2 : lˈaːʊʦobʊs ˌɛra pˈiɡːolo e blˈu, e ˌalle ˈɔʦːo e ʊn ɡwˈarʦo si e fermˈaʦo davˈanʦi al pˈɔrʦo ɡon ˌʊna preʧiziˈone ɡe irˈɛne non si aspeʦːˈava.
+    consistent3 : lˈaːʊθobʊs ˌɛra pˈikʰːolo e blˈu, e ˌalle ˈɔθːo e ʊn kʰwˈarθo si e fermˈaθo davˈanθi al pˈɔrθo kʰon ˌʊna preʧiziˈone kʰe irˈɛne non si aspeθːˈava.
+    inconsistent: lˈaːʊθobʊs ˌɛra pˈixːolo e blˈu, e ˌalle ˈɔθːo e ʊn kʰwˈarɖo si e fermˈaθo davˈanʦi al pˈɔrɖo kʰon ˌʊna preʧiziˈone xe irˈɛne non si aspeɖːˈava.
+
+[36] native      : a bˈɔrdo ʧˈɛrano soltˈanto ʊnanʦjˈana siɲˈora kon ˌʊna bˈorsa dˌella spˈeza e dˈue opˌerˈaːi ke andˈavano a lavorˈare in ʊn kantiˈɛre.
+    consistent1 : a bˈɔrdo ʧˈɛrano solɖˈanɖo ʊnanʦjˈana siɲˈora xon ˌʊna bˈorsa dˌella spˈeza e dˈue opˌerˈaːi xe andˈavano a lavorˈare in ʊn xanɖiˈɛre.
+    consistent2 : a bˈɔrdo ʧˈɛrano solʦˈanʦo ʊnanʦjˈana siɲˈora ɡon ˌʊna bˈorsa dˌella spˈeza e dˈue opˌerˈaːi ɡe andˈavano a lavorˈare in ʊn ɡanʦiˈɛre.
+    consistent3 : a bˈɔrdo ʧˈɛrano solθˈanθo ʊnanʦjˈana siɲˈora kʰon ˌʊna bˈorsa dˌella spˈeza e dˈue opˌerˈaːi kʰe andˈavano a lavorˈare in ʊn kʰanθiˈɛre.
+    inconsistent: a bˈɔrdo ʧˈɛrano solɖˈanɖo ʊnanʦjˈana siɲˈora kʰon ˌʊna bˈorsa dˌella spˈeza e dˈue opˌerˈaːi kʰe andˈavano a lavorˈare in ʊn xanʦiˈɛre.
+
+[37] native      : laʊtˈista a spjeɡˈato ke la lˈinea kostiˈɛra servˈiva sopratːˈutːo ʎi stʊdˈɛnti e i lavoratˈori dˌA paˈezi pjʊ pˈikːoli dˌella ʣˈɔna.
+    consistent1 : laʊɖˈisɖa a spjeɡˈaɖo xe la lˈinea xosɖiˈɛra servˈiva sopraɖːˈuɖːo ʎi sɖʊdˈɛnɖi e i lavoraɖˈori dˌA paˈezi pjʊ pˈixːoli dˌella ʣˈɔna.
+    consistent2 : laʊʦˈisʦa a spjeɡˈaʦo ɡe la lˈinea ɡosʦiˈɛra servˈiva sopraʦːˈuʦːo ʎi sʦʊdˈɛnʦi e i lavoraʦˈori dˌA paˈezi pjʊ pˈiɡːoli dˌella ʣˈɔna.
+    consistent3 : laʊθˈisθa a spjeɡˈaθo kʰe la lˈinea kʰosθiˈɛra servˈiva sopraθːˈuθːo ʎi sθʊdˈɛnθi e i lavoraθˈori dˌA paˈezi pjʊ pˈikʰːoli dˌella ʣˈɔna.
+    inconsistent: laʊʦˈisθa a spjeɡˈaʦo kʰe la lˈinea xosθiˈɛra servˈiva sopraɖːˈuθːo ʎi sɖʊdˈɛnɖi e i lavoraʦˈori dˌA paˈezi pjʊ pˈikʰːoli dˌella ʣˈɔna.
+
+[38] native      : la strˈada korɾˈɛva lˈuŋɡo la kˈɔsta, a vˈɔlte prˈɔprio sˈopra il mˈare e a vˈɔlte tra kˈampi di fˈiki dˈindia e mʊrˈetːi di pjˈɛtra.
+    consistent1 : la sɖrˈada xorɾˈɛva lˈuŋɡo la xˈɔsɖa, a vˈɔlɖe prˈɔprio sˈopra il mˈare e a vˈɔlɖe ɖra xˈampi di fˈixi dˈindia e mʊrˈeɖːi di pjˈɛɖra.
+    consistent2 : la sʦrˈada ɡorɾˈɛva lˈuŋɡo la ɡˈɔsʦa, a vˈɔlʦe prˈɔprio sˈopra il mˈare e a vˈɔlʦe ʦra ɡˈampi di fˈiɡi dˈindia e mʊrˈeʦːi di pjˈɛʦra.
+    consistent3 : la sθrˈada kʰorɾˈɛva lˈuŋɡo la kʰˈɔsθa, a vˈɔlθe prˈɔprio sˈopra il mˈare e a vˈɔlθe θra kʰˈampi di fˈikʰi dˈindia e mʊrˈeθːi di pjˈɛθra.
+    inconsistent: la sɖrˈada ɡorɾˈɛva lˈuŋɡo la ɡˈɔsʦa, a vˈɔlʦe prˈɔprio sˈopra il mˈare e a vˈɔlɖe θra xˈampi di fˈikʰi dˈindia e mʊrˈeʦːi di pjˈɛθra.
+
+[39] native      : da kwˌella strˈada lˈizola si vedˈɛva sˈɛmpre a sinˈistra, e kambjˈava fˈorma lentamˈente, mˈan mˈano ke lˈaːʊtobʊs ʃendˈɛva vˌɛrso sˈud.
+    consistent1 : da xwˌella sɖrˈada lˈizola si vedˈɛva sˈɛmpre a sinˈisɖra, e xambjˈava fˈorma lenɖamˈenɖe, mˈan mˈano xe lˈaːʊɖobʊs ʃendˈɛva vˌɛrso sˈud.
+    consistent2 : da ɡwˌella sʦrˈada lˈizola si vedˈɛva sˈɛmpre a sinˈisʦra, e ɡambjˈava fˈorma lenʦamˈenʦe, mˈan mˈano ɡe lˈaːʊʦobʊs ʃendˈɛva vˌɛrso sˈud.
+    consistent3 : da kʰwˌella sθrˈada lˈizola si vedˈɛva sˈɛmpre a sinˈisθra, e kʰambjˈava fˈorma lenθamˈenθe, mˈan mˈano kʰe lˈaːʊθobʊs ʃendˈɛva vˌɛrso sˈud.
+    inconsistent: da kʰwˌella sθrˈada lˈizola si vedˈɛva sˈɛmpre a sinˈisʦra, e xambjˈava fˈorma lenʦamˈenɖe, mˈan mˈano xe lˈaːʊθobʊs ʃendˈɛva vˌɛrso sˈud.
+
+[40] native      : in alkˌʊni pˈunti il vˈɛnto ˌɛra kozˈi fˈɔrte ke laʊtˈista rallentˈava, e le ˈonde bjˈanke si rompˈevano kˌontro ʎi skˈɔʎi sˈotːo la strˈada.
+    consistent1 : in alxˌʊni pˈunɖi il vˈɛnɖo ˌɛra xozˈi fˈɔrɖe xe laʊɖˈisɖa rallenɖˈava, e le ˈonde bjˈanxe si rompˈevano xˌonɖro ʎi sxˈɔʎi sˈoɖːo la sɖrˈada.
+    consistent2 : in alɡˌʊni pˈunʦi il vˈɛnʦo ˌɛra ɡozˈi fˈɔrʦe ɡe laʊʦˈisʦa rallenʦˈava, e le ˈonde bjˈanɡe si rompˈevano ɡˌonʦro ʎi sɡˈɔʎi sˈoʦːo la sʦrˈada.
+    consistent3 : in alkʰˌʊni pˈunθi il vˈɛnθo ˌɛra kʰozˈi fˈɔrθe kʰe laʊθˈisθa rallenθˈava, e le ˈonde bjˈankʰe si rompˈevano kʰˌonθro ʎi skʰˈɔʎi sˈoθːo la sθrˈada.
+    inconsistent: in alkʰˌʊni pˈunɖi il vˈɛnɖo ˌɛra ɡozˈi fˈɔrʦe xe laʊɖˈisʦa rallenθˈava, e le ˈonde bjˈankʰe si rompˈevano kʰˌonʦro ʎi sxˈɔʎi sˈoʦːo la sɖrˈada.
+
+[41] native      : irˈɛne a notˈato ke pjʊ a sˈud il mˈare diventˈava pjʊ kˈalmo, perkˌe la kˈɔsta formˈava ˌʊna ɡrˈande kˈurva ke lo proteʤːˈɛva dal vˈɛnto.
+    consistent1 : irˈɛne a noɖˈaɖo xe pjʊ a sˈud il mˈare divenɖˈava pjʊ xˈalmo, perxˌe la xˈɔsɖa formˈava ˌʊna ɡrˈande xˈurva xe lo proɖeʤːˈɛva dal vˈɛnɖo.
+    consistent2 : irˈɛne a noʦˈaʦo ɡe pjʊ a sˈud il mˈare divenʦˈava pjʊ ɡˈalmo, perɡˌe la ɡˈɔsʦa formˈava ˌʊna ɡrˈande ɡˈurva ɡe lo proʦeʤːˈɛva dal vˈɛnʦo.
+    consistent3 : irˈɛne a noθˈaθo kʰe pjʊ a sˈud il mˈare divenθˈava pjʊ kʰˈalmo, perkʰˌe la kʰˈɔsθa formˈava ˌʊna ɡrˈande kʰˈurva kʰe lo proθeʤːˈɛva dal vˈɛnθo.
+    inconsistent: irˈɛne a noɖˈaʦo ɡe pjʊ a sˈud il mˈare divenʦˈava pjʊ ɡˈalmo, perɡˌe la xˈɔsʦa formˈava ˌʊna ɡrˈande kʰˈurva kʰe lo proɖeʤːˈɛva dal vˈɛnɖo.
+
+[42] native      : il vjˈaʤːo e dʊrˈato pˈɔko pjʊ di ʊnˈora, kon fermˈate in trˈe paˈezi kostrʊˈiti sˌʊlle kollˈine sˈopra il mˈare.
+    consistent1 : il vjˈaʤːo e dʊrˈaɖo pˈɔxo pjʊ di ʊnˈora, xon fermˈaɖe in ɖrˈe paˈezi xosɖrʊˈiɖi sˌʊlle xollˈine sˈopra il mˈare.
+    consistent2 : il vjˈaʤːo e dʊrˈaʦo pˈɔɡo pjʊ di ʊnˈora, ɡon fermˈaʦe in ʦrˈe paˈezi ɡosʦrʊˈiʦi sˌʊlle ɡollˈine sˈopra il mˈare.
+    consistent3 : il vjˈaʤːo e dʊrˈaθo pˈɔkʰo pjʊ di ʊnˈora, kʰon fermˈaθe in θrˈe paˈezi kʰosθrʊˈiθi sˌʊlle kʰollˈine sˈopra il mˈare.
+    inconsistent: il vjˈaʤːo e dʊrˈaʦo pˈɔɡo pjʊ di ʊnˈora, ɡon fermˈaθe in θrˈe paˈezi kʰosɖrʊˈiɖi sˌʊlle xollˈine sˈopra il mˈare.
+
+[43] native      : marˈina di skˈɔʎo ˌɛra ʊn pˈɔrto mˈolto pˈikːolo, kon ˌʊna deʧˈina di bˈarke, ʊn bˈar e ˌʊna kjˈɛza bjˈanka sˈopra ˌʊna skoʎˈɛra.
+    consistent1 : marˈina di sxˈɔʎo ˌɛra ʊn pˈɔrɖo mˈolɖo pˈixːolo, xon ˌʊna deʧˈina di bˈarxe, ʊn bˈar e ˌʊna xjˈɛza bjˈanxa sˈopra ˌʊna sxoʎˈɛra.
+    consistent2 : marˈina di sɡˈɔʎo ˌɛra ʊn pˈɔrʦo mˈolʦo pˈiɡːolo, ɡon ˌʊna deʧˈina di bˈarɡe, ʊn bˈar e ˌʊna ɡjˈɛza bjˈanɡa sˈopra ˌʊna sɡoʎˈɛra.
+    consistent3 : marˈina di skʰˈɔʎo ˌɛra ʊn pˈɔrθo mˈolθo pˈikʰːolo, kʰon ˌʊna deʧˈina di bˈarkʰe, ʊn bˈar e ˌʊna kʰjˈɛza bjˈankʰa sˈopra ˌʊna skʰoʎˈɛra.
+    inconsistent: marˈina di sxˈɔʎo ˌɛra ʊn pˈɔrʦo mˈolθo pˈixːolo, ɡon ˌʊna deʧˈina di bˈarɡe, ʊn bˈar e ˌʊna xjˈɛza bjˈankʰa sˈopra ˌʊna sɡoʎˈɛra.
+
+[44] native      : nel bˈar irˈɛne a kjˈɛsto al barˈista se kwalkˈuno, kwel ʤˈorno, portˈava paSeʤːˈɛri a kalvˈaɾa kon la prˈɔpria bˈarka.
+    consistent1 : nel bˈar irˈɛne a xjˈɛsɖo al barˈisɖa se xwalxˈuno, xwel ʤˈorno, porɖˈava paSeʤːˈɛri a xalvˈaɾa xon la prˈɔpria bˈarxa.
+    consistent2 : nel bˈar irˈɛne a ɡjˈɛsʦo al barˈisʦa se ɡwalɡˈuno, ɡwel ʤˈorno, porʦˈava paSeʤːˈɛri a ɡalvˈaɾa ɡon la prˈɔpria bˈarɡa.
+    consistent3 : nel bˈar irˈɛne a kʰjˈɛsθo al barˈisθa se kʰwalkʰˈuno, kʰwel ʤˈorno, porθˈava paSeʤːˈɛri a kʰalvˈaɾa kʰon la prˈɔpria bˈarkʰa.
+    inconsistent: nel bˈar irˈɛne a xjˈɛsʦo al barˈisɖa se kʰwalkʰˈuno, xwel ʤˈorno, porʦˈava paSeʤːˈɛri a xalvˈaɾa kʰon la prˈɔpria bˈarɡa.
+
+[45] native      : il barˈista a dˈetːo ke in ʤornˈate kˌome kwˌella i peskatˈori restˈavano a tˈɛrɾa, ma ke kwalkˈuno lavorˈava komˈunkwe.
+    consistent1 : il barˈisɖa a dˈeɖːo xe in ʤornˈaɖe xˌome xwˌella i pesxaɖˈori resɖˈavano a ɖˈɛrɾa, ma xe xwalxˈuno lavorˈava xomˈunxwe.
+    consistent2 : il barˈisʦa a dˈeʦːo ɡe in ʤornˈaʦe ɡˌome ɡwˌella i pesɡaʦˈori resʦˈavano a ʦˈɛrɾa, ma ɡe ɡwalɡˈuno lavorˈava ɡomˈunɡwe.
+    consistent3 : il barˈisθa a dˈeθːo kʰe in ʤornˈaθe kʰˌome kʰwˌella i peskʰaθˈori resθˈavano a θˈɛrɾa, ma kʰe kʰwalkʰˈuno lavorˈava kʰomˈunkʰwe.
+    inconsistent: il barˈisɖa a dˈeɖːo kʰe in ʤornˈaʦe kʰˌome kʰwˌella i peskʰaʦˈori resθˈavano a θˈɛrɾa, ma ɡe kʰwalɡˈuno lavorˈava kʰomˈunɡwe.
+
+[46] native      : pˈɔi a indikˈato ʊn wˈɔmo sedˈuto a ʊn tˈavolo viʧˈino ˌalla finˈɛstra, ke bevˈɛva ʊn kaffˈɛ e kontrollˈava kwalkˈɔza sʊl telˈɛfono.
+    consistent1 : pˈɔi a indixˈaɖo ʊn wˈɔmo sedˈuɖo a ʊn ɖˈavolo viʧˈino ˌalla finˈɛsɖra, xe bevˈɛva ʊn xaffˈɛ e xonɖrollˈava xwalxˈɔza sʊl ɖelˈɛfono.
+    consistent2 : pˈɔi a indiɡˈaʦo ʊn wˈɔmo sedˈuʦo a ʊn ʦˈavolo viʧˈino ˌalla finˈɛsʦra, ɡe bevˈɛva ʊn ɡaffˈɛ e ɡonʦrollˈava ɡwalɡˈɔza sʊl ʦelˈɛfono.
+    consistent3 : pˈɔi a indikʰˈaθo ʊn wˈɔmo sedˈuθo a ʊn θˈavolo viʧˈino ˌalla finˈɛsθra, kʰe bevˈɛva ʊn kʰaffˈɛ e kʰonθrollˈava kʰwalkʰˈɔza sʊl θelˈɛfono.
+    inconsistent: pˈɔi a indikʰˈaθo ʊn wˈɔmo sedˈuʦo a ʊn ɖˈavolo viʧˈino ˌalla finˈɛsɖra, ɡe bevˈɛva ʊn kʰaffˈɛ e ɡonʦrollˈava xwalxˈɔza sʊl ɖelˈɛfono.
+
+[47] native      : lwˈɔmo si kjamˈava nikˈola amˈato, e trasportˈava mˈɛrʧi e persˈone tra la kˈɔsta e lˈizola kon ˌʊna bˈarka a motˈore.
+    consistent1 : lwˈɔmo si xjamˈava nixˈola amˈaɖo, e ɖrasporɖˈava mˈɛrʧi e persˈone ɖra la xˈɔsɖa e lˈizola xon ˌʊna bˈarxa a moɖˈore.
+    consistent2 : lwˈɔmo si ɡjamˈava niɡˈola amˈaʦo, e ʦrasporʦˈava mˈɛrʧi e persˈone ʦra la ɡˈɔsʦa e lˈizola ɡon ˌʊna bˈarɡa a moʦˈore.
+    consistent3 : lwˈɔmo si kʰjamˈava nikʰˈola amˈaθo, e θrasporθˈava mˈɛrʧi e persˈone θra la kʰˈɔsθa e lˈizola kʰon ˌʊna bˈarkʰa a moθˈore.
+    inconsistent: lwˈɔmo si xjamˈava nixˈola amˈaʦo, e ɖrasporɖˈava mˈɛrʧi e persˈone θra la kʰˈɔsɖa e lˈizola ɡon ˌʊna bˈarɡa a moʦˈore.
+
+[48] native      : nikˈola a askoltˈato la rikjˈɛsta di irˈɛne e a ɡwardˈato il mˈare fʊˈori dˌalla finˈɛstra per ʊn lˈuŋɡo momˈento.
+    consistent1 : nixˈola a asxolɖˈaɖo la rixjˈɛsɖa di irˈɛne e a ɡwardˈaɖo il mˈare fʊˈori dˌalla finˈɛsɖra per ʊn lˈuŋɡo momˈenɖo.
+    consistent2 : niɡˈola a asɡolʦˈaʦo la riɡjˈɛsʦa di irˈɛne e a ɡwardˈaʦo il mˈare fʊˈori dˌalla finˈɛsʦra per ʊn lˈuŋɡo momˈenʦo.
+    consistent3 : nikʰˈola a askʰolθˈaθo la rikʰjˈɛsθa di irˈɛne e a ɡwardˈaθo il mˈare fʊˈori dˌalla finˈɛsθra per ʊn lˈuŋɡo momˈenθo.
+    inconsistent: nixˈola a asɡolθˈaʦo la rikʰjˈɛsθa di irˈɛne e a ɡwardˈaθo il mˈare fʊˈori dˌalla finˈɛsʦra per ʊn lˈuŋɡo momˈenɖo.
+
+[49] native      : pˈɔi a spjeɡˈato ke da marˈina di skˈɔʎo il vjˈaʤːo dʊrˈava sˈolo kwaɾˈanta minˈuti, e ke il lˈato sˈud dellˈizola ˌɛra protˈɛtːo dˌalle ˈonde.
+    consistent1 : pˈɔi a spjeɡˈaɖo xe da marˈina di sxˈɔʎo il vjˈaʤːo dʊrˈava sˈolo xwaɾˈanɖa minˈuɖi, e xe il lˈaɖo sˈud dellˈizola ˌɛra proɖˈɛɖːo dˌalle ˈonde.
+    consistent2 : pˈɔi a spjeɡˈaʦo ɡe da marˈina di sɡˈɔʎo il vjˈaʤːo dʊrˈava sˈolo ɡwaɾˈanʦa minˈuʦi, e ɡe il lˈaʦo sˈud dellˈizola ˌɛra proʦˈɛʦːo dˌalle ˈonde.
+    consistent3 : pˈɔi a spjeɡˈaθo kʰe da marˈina di skʰˈɔʎo il vjˈaʤːo dʊrˈava sˈolo kʰwaɾˈanθa minˈuθi, e kʰe il lˈaθo sˈud dellˈizola ˌɛra proθˈɛθːo dˌalle ˈonde.
+    inconsistent: pˈɔi a spjeɡˈaʦo kʰe da marˈina di skʰˈɔʎo il vjˈaʤːo dʊrˈava sˈolo kʰwaɾˈanʦa minˈuθi, e ɡe il lˈaʦo sˈud dellˈizola ˌɛra proɖˈɛɖːo dˌalle ˈonde.
+
+[50] native      : "poSjˈamo partˈire tra ʊnˈora, kwˈando avrˌɔ karikˈato le kˈaSe di frˈutːa per il neɡˈɔʦio di kalvˈaɾa", a dˈetːo nikˈola.
+    consistent1 : "poSjˈamo parɖˈire ɖra ʊnˈora, xwˈando avrˌɔ xarixˈaɖo le xˈaSe di frˈuɖːa per il neɡˈɔʦio di xalvˈaɾa", a dˈeɖːo nixˈola.
+    consistent2 : "poSjˈamo parʦˈire ʦra ʊnˈora, ɡwˈando avrˌɔ ɡariɡˈaʦo le ɡˈaSe di frˈuʦːa per il neɡˈɔʦio di ɡalvˈaɾa", a dˈeʦːo niɡˈola.
+    consistent3 : "poSjˈamo parθˈire θra ʊnˈora, kʰwˈando avrˌɔ kʰarikʰˈaθo le kʰˈaSe di frˈuθːa per il neɡˈɔʦio di kʰalvˈaɾa", a dˈeθːo nikʰˈola.
+    inconsistent: "poSjˈamo parʦˈire ɖra ʊnˈora, ɡwˈando avrˌɔ kʰariɡˈaɖo le ɡˈaSe di frˈuɖːa per il neɡˈɔʦio di ɡalvˈaɾa", a dˈeɖːo niɡˈola.
+
+[51] native      : la frˈutːa ˌɛra destinˈata allˈuniko neɡˈɔʦio di alimentˈari dellˈizola, ke riʧevˈɛva le mˈɛrʧi trˈe vˈɔlte ˌalla setːimˈana.
+    consistent1 : la frˈuɖːa ˌɛra desɖinˈaɖa allˈunixo neɡˈɔʦio di alimenɖˈari dellˈizola, xe riʧevˈɛva le mˈɛrʧi ɖrˈe vˈɔlɖe ˌalla seɖːimˈana.
+    consistent2 : la frˈuʦːa ˌɛra desʦinˈaʦa allˈuniɡo neɡˈɔʦio di alimenʦˈari dellˈizola, ɡe riʧevˈɛva le mˈɛrʧi ʦrˈe vˈɔlʦe ˌalla seʦːimˈana.
+    consistent3 : la frˈuθːa ˌɛra desθinˈaθa allˈunikʰo neɡˈɔʦio di alimenθˈari dellˈizola, kʰe riʧevˈɛva le mˈɛrʧi θrˈe vˈɔlθe ˌalla seθːimˈana.
+    inconsistent: la frˈuʦːa ˌɛra desɖinˈaʦa allˈunixo neɡˈɔʦio di alimenʦˈari dellˈizola, xe riʧevˈɛva le mˈɛrʧi ʦrˈe vˈɔlɖe ˌalla seɖːimˈana.
+
